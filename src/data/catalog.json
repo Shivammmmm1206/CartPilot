@@ -1,0 +1,167 @@
+[
+  {
+    "id": "tshirt-001",
+    "name": "Classic White Crew Tee",
+    "category": "t-shirt",
+    "color": "white",
+    "size": ["XS", "S", "M", "L", "XL", "XXL"],
+    "price": 499,
+    "currency": "INR",
+    "stock": 120,
+    "description": "100% cotton, everyday essential crew-neck tee."
+  },
+  {
+    "id": "tshirt-002",
+    "name": "Midnight Black Slim Tee",
+    "category": "t-shirt",
+    "color": "black",
+    "size": ["S", "M", "L", "XL"],
+    "price": 549,
+    "currency": "INR",
+    "stock": 95,
+    "description": "Slim-fit black tee, soft-touch fabric."
+  },
+  {
+    "id": "tshirt-003",
+    "name": "Ocean Blue Graphic Tee",
+    "category": "t-shirt",
+    "color": "blue",
+    "size": ["XS", "S", "M", "L", "XL"],
+    "price": 699,
+    "currency": "INR",
+    "stock": 60,
+    "description": "Bold wave-print graphic on ocean-blue base."
+  },
+  {
+    "id": "tshirt-004",
+    "name": "Forest Green Pocket Tee",
+    "category": "t-shirt",
+    "color": "green",
+    "size": ["S", "M", "L"],
+    "price": 599,
+    "currency": "INR",
+    "stock": 45,
+    "description": "Classic pocket tee in earthy forest green."
+  },
+  {
+    "id": "tshirt-005",
+    "name": "Coral Red V-Neck Tee",
+    "category": "t-shirt",
+    "color": "red",
+    "size": ["XS", "S", "M", "L", "XL", "XXL"],
+    "price": 529,
+    "currency": "INR",
+    "stock": 80,
+    "description": "Lightweight v-neck in a warm coral-red hue."
+  },
+  {
+    "id": "tshirt-006",
+    "name": "Heather Grey Melange Tee",
+    "category": "t-shirt",
+    "color": "grey",
+    "size": ["S", "M", "L", "XL"],
+    "price": 579,
+    "currency": "INR",
+    "stock": 110,
+    "description": "Melange knit heather grey — the perfect neutral."
+  },
+  {
+    "id": "tshirt-007",
+    "name": "Lavender Oversized Tee",
+    "category": "t-shirt",
+    "color": "lavender",
+    "size": ["S", "M", "L", "XL"],
+    "price": 749,
+    "currency": "INR",
+    "stock": 35,
+    "description": "Relaxed oversized silhouette in soft lavender."
+  },
+  {
+    "id": "tshirt-008",
+    "name": "Mustard Yellow Tie-Dye Tee",
+    "category": "t-shirt",
+    "color": "yellow",
+    "size": ["XS", "S", "M", "L"],
+    "price": 799,
+    "currency": "INR",
+    "stock": 28,
+    "description": "Hand-dyed tie-dye pattern in warm mustard tones."
+  },
+  {
+    "id": "tshirt-009",
+    "name": "Navy Striped Polo Tee",
+    "category": "t-shirt",
+    "color": "navy",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "price": 849,
+    "currency": "INR",
+    "stock": 55,
+    "description": "Smart navy-and-white Breton stripe polo tee."
+  },
+  {
+    "id": "tshirt-010",
+    "name": "Olive Cargo-Pocket Tee",
+    "category": "t-shirt",
+    "color": "olive",
+    "size": ["M", "L", "XL"],
+    "price": 649,
+    "currency": "INR",
+    "stock": 40,
+    "description": "Utility-inspired tee with twin cargo pockets in olive."
+  },
+  {
+    "id": "tshirt-011",
+    "name": "Pastel Pink Crop Tee",
+    "category": "t-shirt",
+    "color": "pink",
+    "size": ["XS", "S", "M"],
+    "price": 649,
+    "currency": "INR",
+    "stock": 50,
+    "description": "Trendy cropped silhouette in pastel baby-pink."
+  },
+  {
+    "id": "tshirt-012",
+    "name": "Burgundy Long-Sleeve Tee",
+    "category": "t-shirt",
+    "color": "burgundy",
+    "size": ["S", "M", "L", "XL"],
+    "price": 699,
+    "currency": "INR",
+    "stock": 65,
+    "description": "Full-sleeve tee in rich burgundy for cooler days."
+  },
+  {
+    "id": "tshirt-013",
+    "name": "Off-White Linen Blend Tee",
+    "category": "t-shirt",
+    "color": "off-white",
+    "size": ["XS", "S", "M", "L", "XL"],
+    "price": 899,
+    "currency": "INR",
+    "stock": 30,
+    "description": "Breathable linen-cotton blend in off-white for summer."
+  },
+  {
+    "id": "tshirt-014",
+    "name": "Charcoal Raglan Tee",
+    "category": "t-shirt",
+    "color": "charcoal",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "price": 619,
+    "currency": "INR",
+    "stock": 75,
+    "description": "Sporty raglan sleeves in charcoal with white contrast."
+  },
+  {
+    "id": "tshirt-015",
+    "name": "Teal Embroidered Logo Tee",
+    "category": "t-shirt",
+    "color": "teal",
+    "size": ["S", "M", "L"],
+    "price": 999,
+    "currency": "INR",
+    "stock": 20,
+    "description": "Premium teal tee with small embroidered logo on chest."
+  }
+]
