@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartPilot — Conversational Checkout Agent</title>
+  <meta name="description"
+    content="CartPilot lets you shop by describing what you need in plain language. Powered by AI and Razorpay." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ── Header ──────────────────────────────────────────────────────────── -->
+  <header class="header">
+    <div class="header-logo" aria-hidden="true">
+      <!-- Cart icon -->
+      <svg viewBox="0 0 24 24">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+    </div>
+    <div class="header-info">
+      <h1>CartPilot</h1>
+      <p>Describe what you need &mdash; I&rsquo;ll handle the checkout.</p>
+    </div>
+    <span class="header-badge">Test Mode</span>
+  </header>
+
+  <!-- ── Chat messages ───────────────────────────────────────────────────── -->
+  <main id="chatWindow" class="chat-window" aria-live="polite" aria-label="Chat messages">
+    <!-- Seed message from bot -->
+    <div class="message bot" role="article">
+      <div class="avatar" aria-label="CartPilot bot">CP</div>
+      <div class="bubble">
+        👋 Hi! I&rsquo;m <strong>CartPilot</strong>. Tell me what you&rsquo;re looking for —
+        for example: <em>&ldquo;I need a blue t-shirt in size M under ₹700.&rdquo;</em>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── Input bar ───────────────────────────────────────────────────────── -->
+  <footer class="input-bar">
+    <textarea
+      id="userInput"
+      rows="1"
+      placeholder="e.g. Show me a black t-shirt in size L…"
+      aria-label="Your message"
+      autocomplete="off"
+      spellcheck="true"
+    ></textarea>
+    <button id="sendBtn" aria-label="Send message">
+      <!-- Send icon -->
+      <svg viewBox="0 0 24 24">
+        <line x1="22" y1="2" x2="11" y2="13"/>
+        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+      </svg>
+    </button>
+  </footer>
+
+</div>
+
+<script src="chat.js"></script>
+</body>
+</html>
